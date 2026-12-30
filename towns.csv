@@ -1,0 +1,21 @@
+town,checkin,checkout,race,what_happens_there,by_train_or_bus,read_on
+Edinburgh,2027-06-30,2027-07-02,men,"Riders' parade Wed 30 June, start of stage 1 Fri 2 July",Carlisle 1 h 20 min,2026-12-30
+Galashiels,2027-07-01,2027-07-02,men,"Stage 1 rides past, the climb is at Melrose",Edinburgh 53 min,2026-12-30
+Carlisle,2027-07-02,2027-07-03,men,"Finish of stage 1, Fri 2 July, by the castle",Penrith 15 min,2026-12-30
+Penrith,2027-07-02,2027-07-03,men,Between the finish in Carlisle and the start in Keswick,Keswick 40 min by bus,2026-12-30
+Keswick,2027-07-02,2027-07-03,men,"Start of stage 2, Sat 3 July","Bus from Penrith, 40 min",2026-12-30
+Windermere,2027-07-02,2027-07-03,men,"Stage 2 rides through, Sat 3 July",Oxenholme 19 min,2026-12-30
+Lancaster,2027-07-02,2027-07-03,men,"Stage 2 rides through, the climbs begin here",Penrith 38 min,2026-12-30
+Liverpool,2027-07-03,2027-07-04,men,"Finish of stage 2, Sat 3 July, on The Strand",Chester 47 min,2026-12-30
+Chester,2027-07-03,2027-07-04,men,Between Liverpool and the start in Welshpool,Shrewsbury 53 min,2026-12-30
+Shrewsbury,2027-07-03,2027-07-04,men,Nearest larger town to the start in Welshpool,Welshpool 22 min,2026-12-30
+Welshpool,2027-07-03,2027-07-04,men,"Start of stage 3, Sun 4 July",Shrewsbury 22 min,2026-12-30
+Brecon,2027-07-03,2027-07-04,men,"Stage 3 rides through, before the big climbs",No station,2026-12-30
+Caerphilly,2027-07-03,2027-07-05,men,"Last climb before Cardiff, Sun 4 July",Cardiff 20 min,2026-12-30
+Cardiff,2027-07-03,2027-07-05,men,"Finish of stage 3, Sun 4 July",Shrewsbury 2 h,2026-12-30
+Leeds,2027-07-29,2027-07-30,women,"Start of women's stage 1, Fri 30 July",Manchester 53 min,2026-12-30
+Huddersfield,2027-07-29,2027-07-30,women,"Women's stage 1 rides through, Fri 30 July",Leeds 20 min,2026-12-30
+Manchester,2027-07-30,2027-07-31,women,Finish Fri 30 July and next start Sat 31 July,Sheffield 56 min,2026-12-30
+Castleton,2027-07-30,2027-07-31,women,"Winnats Pass, women's stage 2, Sat 31 July","Hope station, 26 min from Sheffield",2026-12-30
+Sheffield,2027-07-31,2027-08-01,women,"Finish of women's stage 2, Sat 31 July",Manchester 56 min,2026-12-30
+London,2027-07-31,2027-08-02,women,"Team time trial, women's stage 3, Sun 1 August",Sheffield about 2 h,2026-12-30
